@@ -1,2 +1,5 @@
 env/*
 local-ai-craftbook.md
+server/run.sh
+server_logs/*
+server/server_logs/*
